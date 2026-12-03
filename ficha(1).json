@@ -1,0 +1,6 @@
+{
+  "alias": "Erick R.",
+  "proyecto": "FleteTonelada",
+  "descripcion": "Plataforma web que conecta a empresas que necesitan mover carga pesada (de 3.5 a 30 toneladas) con transportistas independientes. Permite cotizar un flete, publicar la carga, que un transportista la acepte, confirmar la entrega con un PIN de 6 dígitos y liberar un pago en garantía simulado. Maneja tres roles: cliente, transportista y administrador.",
+  "tecnologias": ["HTML5", "CSS3", "JavaScript", "PHP 8", "MySQL/MariaDB", "Apache (XAMPP)", "PDO"]
+}
